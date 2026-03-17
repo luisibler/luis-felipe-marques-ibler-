@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Mapa Mental - Big Data e Estruturas de Dados</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#f0f4f8;
+    text-align:center;
+}
+
+h1{
+    margin-top:30px;
+}
+
+.mapa{
+    width:80%;
+    margin:auto;
+    margin-top:40px;
+}
+
+ul{
+    list-style:none;
+    padding-left:20px;
+}
+
+li{
+    margin:10px;
+}
+
+.no{
+    background:#4CAF50;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.no:hover{
+    background:#45a049;
+}
+
+.filho{
+    display:none;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Mapa Mental: Big Data e Estruturas de Dados</h1>
+
+<div class="mapa">
+
+<ul>
+
+<li>
+<span class="no" onclick="toggle(this)">Big Data</span>
+
+<ul class="filho">
+
+<li>
+<span class="no" onclick="toggle(this)">Características</span>
+<ul class="filho">
+<li>Volume</li>
+<li>Velocidade</li>
+<li>Variedade</li>
+<li>Veracidade</li>
+</ul>
+</li>
+
+<li>
+<span class="no" onclick="toggle(this)">Tecnologias</span>
+<ul class="filho">
+<li>Hadoop</li>
+<li>Spark</li>
+<li>NoSQL</li>
+</ul>
+</li>
+
+<li>
+<span class="no" onclick="toggle(this)">Aplicações</span>
+<ul class="filho">
+<li>Netflix</li>
+<li>Amazon</li>
+<li>Redes Sociais</li>
+</ul>
+</li>
+
+</ul>
+</li>
+
+<li>
+<span class="no" onclick="toggle(this)">Estruturas de Dados</span>
+
+<ul class="filho">
+
+<li>
+<span class="no" onclick="toggle(this)">Lineares</span>
+<ul class="filho">
+<li>Lista</li>
+<li>Pilha</li>
+<li>Fila</li>
+</ul>
+</li>
+
+<li>
+<span class="no" onclick="toggle(this)">Não Lineares</span>
+<ul class="filho">
+<li>Árvores</li>
+<li>Grafos</li>
+</ul>
+</li>
+
+<li>
+<span class="no" onclick="toggle(this)">Importância</span>
+<ul class="filho">
+<li>Organização de dados</li>
+<li>Eficiência</li>
+<li>Performance</li>
+</ul>
+</li>
+
+</ul>
+</li>
+
+</ul>
+
+</div>
+
+<script>
+
+function toggle(elemento){
+
+let filho = elemento.nextElementSibling;
+
+if(filho.style.display === "block"){
+    filho.style.display = "none";
+}
+else{
+    filho.style.display = "block";
+}
+
+}
+
+</script>
+
+</body>
+</html>
